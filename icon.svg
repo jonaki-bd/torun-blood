@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="রক্তসেতু">
+  <title>রক্তসেতু</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E62B47"/>
+      <stop offset="0.5" stop-color="#C8102E"/>
+      <stop offset="1" stop-color="#7E081D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF788C" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF788C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFD6DD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- full-bleed background (maskable-safe; OS/launcher applies the rounding) -->
+  <rect width="1000" height="1000" fill="url(#bg)"/>
+  <ellipse cx="500" cy="430" rx="380" ry="380" fill="url(#glow)"/>
+
+  <!-- blood drop -->
+  <path d="M500 168 C548 298 678 378 678 478 C678 572 598 632 500 632
+           C402 632 322 572 322 478 C322 378 452 298 500 168 Z"
+        fill="url(#drop)"/>
+
+  <!-- bridge: hangers, arch, deck, pillars -->
+  <g stroke="#FFFFFF" stroke-width="17" stroke-linecap="round">
+    <line x1="352" y1="686" x2="352" y2="742"/>
+    <line x1="426" y1="658" x2="426" y2="742"/>
+    <line x1="500" y1="648" x2="500" y2="742"/>
+    <line x1="574" y1="658" x2="574" y2="742"/>
+    <line x1="648" y1="686" x2="648" y2="742"/>
+  </g>
+  <path d="M268 742 Q500 554 732 742" fill="none" stroke="#FFFFFF"
+        stroke-width="30" stroke-linecap="round"/>
+  <rect x="238" y="726" width="524" height="36" rx="18" fill="#FFFFFF"/>
+  <rect x="287" y="762" width="26" height="44" rx="12" fill="#FFFFFF"/>
+  <rect x="687" y="762" width="26" height="44" rx="12" fill="#FFFFFF"/>
+</svg>
